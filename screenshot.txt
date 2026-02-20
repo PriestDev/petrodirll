@@ -1,0 +1,5 @@
+/* 
+ * This is a placeholder for theme screenshot
+ * In production, replace with actual screenshot.png file (880x660px recommended)
+ * or upload via: theme-name/screenshot.png
+ */
